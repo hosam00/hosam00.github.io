@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead Generation - Hossam Gamal</title>
+    <meta name="description" content="Web scraping for lead generation. Build verified business contact lists from Yelp, Yellow Pages, Clutch, BBB, and industry directories.">
+    <link rel="stylesheet" href="styles.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Hossam Gamal</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="real-estate.html" class="nav-link">Real Estate</a></li>
+                <li><a href="ecommerce.html" class="nav-link">E-commerce</a></li>
+                <li><a href="lead-generation.html" class="nav-link active">Lead Generation</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Niche Hero -->
+    <section class="niche-hero">
+        <div class="container">
+            <div class="niche-hero-content">
+                <div class="niche-hero-text">
+                    <span class="niche-label"><i class="fas fa-users"></i> Lead Generation</span>
+                    <h1>Lead lists that don't bounce.</h1>
+                    <p>Most lead lists are outdated, incomplete, or full of wrong contacts. I scrape business directories and industry sites to build targeted lists with real names, phone numbers, emails, and business details — organized by city, category, and rating.</p>
+                    <a href="#contact" class="cta-button">Get a Sample List of Leads in Your Target City</a>
+                </div>
+                <div class="niche-hero-visual">
+                    <img src="assets/yelp-scraper.jpg" alt="Yelp business data exported to Excel">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem / Value Section -->
+    <section class="niche-value">
+        <div class="container">
+            <h2 class="section-title">Built for list quality, not list volume</h2>
+            <div class="value-grid">
+                <div class="value-card">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <h3>High bounce rates</h3>
+                    <p>Scraped emails go stale fast. I pull from current directory listings and structure the data so you can validate before sending.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-bullseye"></i>
+                    <h3>Wrong contacts</h3>
+                    <p>Geo-targeting and category filtering mean you reach the businesses that actually match your offer.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-sync-alt"></i>
+                    <h3>Stale data</h3>
+                    <p>Directories update constantly. Scheduled re-scrapes keep your outreach lists current.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Section -->
+    <section class="case-study-section niche-case-study">
+        <div class="container">
+            <h2 class="section-title">Case Study: Yelp-Style Business & Contact Scraping</h2>
+            <div class="case-study-layout">
+                <div class="case-study-image">
+                    <img src="assets/yelp-scraper.jpg" alt="Yelp business data in spreadsheet format">
+                </div>
+                <div class="case-study-content">
+                    <div class="case-study-block">
+                        <h3><i class="fas fa-exclamation-circle"></i> The Problem</h3>
+                        <p>A marketing agency needed targeted lead lists from Yelp across 15 different business categories and 8 cities. Their previous lists had high bounce rates and too many irrelevant contacts, which slowed down their outreach team.</p>
+                    </div>
+                    <div class="case-study-block">
+                        <h3><i class="fas fa-lightbulb"></i> The Solution</h3>
+                        <p>I built a geo-targeted scraper that extracted business names, categories, ratings, review counts, phone numbers, addresses, websites, and other available contact details. The data was deduplicated, formatted, and delivered city by city.</p>
+                    </div>
+                    <div class="case-study-block">
+                        <h3><i class="fas fa-trophy"></i> The Result</h3>
+                        <ul>
+                            <li>Tens of thousands of business contacts collected across the target cities</li>
+                            <li>Significant reduction in email bounce rate</li>
+                            <li>More qualified leads per campaign for the client</li>
+                        </ul>
+                    </div>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">BeautifulSoup</span>
+                        <span class="tech-tag">Requests</span>
+                        <span class="tech-tag">CSV</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scope Section -->
+    <section class="scope">
+        <div class="container">
+            <h2 class="section-title">What you get</h2>
+            <div class="scope-grid">
+                <div class="scope-item">
+                    <i class="fas fa-address-card"></i>
+                    <h4>Contact fields</h4>
+                    <p>Business name, category, phone, email, website, address, rating, review count, and source URL.</p>
+                </div>
+                <div class="scope-item">
+                    <i class="fas fa-globe"></i>
+                    <h4>Source coverage</h4>
+                    <p>Yelp, Yellow Pages, Clutch, BBB, Trustpilot, industry directories, and agent/broker profile sites.</p>
+                </div>
+                <div class="scope-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h4>Geo & category targeting</h4>
+                    <p>Filter by city, region, category, rating threshold, or review count to match your ideal prospect.</p>
+                </div>
+                <div class="scope-item">
+                    <i class="fas fa-file-export"></i>
+                    <h4>Delivery formats</h4>
+                    <p>CSV, Excel, JSON, or direct API/database integration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing</h2>
+            <p class="section-intro">Same tiers across all services. Start with a low-risk pilot to validate the data before scaling.</p>
+
+            <div class="pricing-category">
+                <h3><i class="fas fa-bolt"></i> One-Time Scrapes</h3>
+                <p class="pricing-subtitle">Perfect for projects with defined scope</p>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Small / Pilot</h4>
+                            <div class="pricing-price">$150</div>
+                            <div class="pricing-delivery">2-3 days delivery</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Up to 2,000 records</li>
+                            <li><i class="fas fa-check"></i> 1 website</li>
+                            <li><i class="fas fa-check"></i> CSV/Excel/JSON export</li>
+                            <li><i class="fas fa-check"></i> Sample data first</li>
+                        </ul>
+                        <a href="#contact" class="cta-button">Start a Pilot</a>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h4>Medium</h4>
+                            <div class="pricing-price">$400</div>
+                            <div class="pricing-delivery">5-7 days delivery</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Up to 10,000 records</li>
+                            <li><i class="fas fa-check"></i> Up to 3 websites</li>
+                            <li><i class="fas fa-check"></i> Scheduled updates</li>
+                            <li><i class="fas fa-check"></i> API access</li>
+                        </ul>
+                        <a href="#contact" class="cta-button">Get Started</a>
+                    </div>
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Large</h4>
+                            <div class="pricing-price">$1,000+</div>
+                            <div class="pricing-delivery">10-14 days delivery</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 25,000+ records</li>
+                            <li><i class="fas fa-check"></i> Multiple websites</li>
+                            <li><i class="fas fa-check"></i> Custom delivery format</li>
+                            <li><i class="fas fa-check"></i> Priority support</li>
+                        </ul>
+                        <a href="#contact" class="cta-button">Get Started</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-category">
+                <h3><i class="fas fa-calendar-alt"></i> Monthly Retainers</h3>
+                <p class="pricing-subtitle">For ongoing data needs</p>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Starter</h4>
+                            <div class="pricing-price">$300<span>/mo</span></div>
+                            <div class="pricing-delivery">Weekly updates</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Up to 5K records/month</li>
+                            <li><i class="fas fa-check"></i> 1 scraping task</li>
+                            <li><i class="fas fa-check"></i> Email support</li>
+                        </ul>
+                        <a href="#contact" class="cta-button">Get Started</a>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">Best Value</div>
+                        <div class="pricing-header">
+                            <h4>Growth</h4>
+                            <div class="pricing-price">$600<span>/mo</span></div>
+                            <div class="pricing-delivery">Daily updates</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Up to 20K records/month</li>
+                            <li><i class="fas fa-check"></i> Multiple tasks</li>
+                            <li><i class="fas fa-check"></i> Priority support</li>
+                        </ul>
+                        <a href="#contact" class="cta-button">Get Started</a>
+                    </div>
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h4>Enterprise</h4>
+                            <div class="pricing-price">Custom</div>
+                            <div class="pricing-delivery">Custom frequency</div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> Unlimited records</li>
+                            <li><i class="fas fa-check"></i> Custom integration</li>
+                            <li><i class="fas fa-check"></i> Dedicated support</li>
+                        </ul>
+                        <a href="#contact" class="cta-button">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Lead Generation FAQ</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>How do you verify emails?</summary>
+                    <p>I extract emails only from publicly listed business profiles and directories. For higher confidence, I format and deduplicate the data so your email validation tool can run cleanly. Full inbox verification is not included by default but can be added.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Can you target by city and category?</summary>
+                    <p>Yes. Most directory sites allow filtering by location and category, and I can build the scraper around those filters. If the directory doesn’t support it natively, I structure the output so you can filter after delivery.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="niche-cta">
+        <div class="container">
+            <div class="niche-cta-box">
+                <h2>Try a sample lead list before you commit</h2>
+                <p>Send me a city and business category and I'll deliver a free sample of leads so you can check the fields and quality.</p>
+                <a href="#contact" class="cta-button">Get a Free Sample</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">Tell me about your project and I'll get back to you within 2 hours.</p>
+            <div class="contact-content">
+                <div class="contact-methods">
+                    <a href="mailto:hosamgamal33345@gmail.com" class="contact-btn">
+                        <i class="fas fa-envelope"></i> Email Me
+                    </a>
+                </div>
+                <p class="contact-description">Ready to automate your data collection? Connect with me directly.</p>
+                <div class="contact-icons">
+                    <a href="mailto:hosamgamal33345@gmail.com" title="Email" class="magnetic-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/hossam-gamal00" title="LinkedIn" target="_blank" rel="noopener noreferrer" class="magnetic-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/hosam00" title="GitHub" target="_blank" rel="noopener noreferrer" class="magnetic-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Hossam Gamal. Professional Web Scraping Services.</p>
+            <p>Email: hosamgamal33345@gmail.com</p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/hossam-gamal00" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/hosam00" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="mailto:hosamgamal33345@gmail.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

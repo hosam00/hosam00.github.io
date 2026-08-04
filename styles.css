@@ -38,9 +38,13 @@ body {
 }
 
 .container {
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 2rem;
+}
+
+section {
+  width: 100%;
 }
 
 /* Typography */
@@ -196,12 +200,43 @@ a:hover {
   background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
 }
 
+.hero-fullwidth {
+  position: relative;
+  background: url('assets/hero-bg.jpg?v=4') center center / cover no-repeat;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.hero-fullwidth::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(15, 15, 15, 0.85) 0%, rgba(15, 15, 15, 0.7) 100%);
+  z-index: 1;
+}
+
+.hero-fullwidth .container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 100%;
+  padding: 0 4rem;
+}
+
 .hero-content {
   display: flex;
   align-items: center;
   gap: 4rem;
   max-width: 1000px;
   margin: 0 auto;
+}
+
+.hero-fullwidth .hero-content {
+  max-width: 1400px;
+  justify-content: flex-start;
 }
 
 .hero-profile {
@@ -235,25 +270,31 @@ a:hover {
   text-align: left;
 }
 
-.hero-text-only .hero-content {
-  justify-content: center;
+.hero-fullwidth .hero-text {
+  max-width: 900px;
 }
 
-.hero-text-only .hero-text {
-  text-align: center;
-  max-width: 800px;
-}
-
-.hero-text-only .hero-text h1 {
+.hero-fullwidth .hero-text h1 {
   margin-bottom: 1rem;
   background: linear-gradient(135deg, var(--accent-primary), var(--accent-warm));
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  line-height: 1.1;
 }
 
-.hero-text-only .trust-badges {
-  justify-content: center;
+.hero-fullwidth .hero-subtitle {
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+}
+
+.hero-fullwidth .hero-description {
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  max-width: 700px;
+}
+
+.hero-fullwidth .trust-badges {
+  justify-content: flex-start;
 }
 
 .hero-subtitle {
@@ -1326,14 +1367,32 @@ footer p:first-of-type {
     padding: 4rem 0;
   }
 
+  .hero-fullwidth {
+    min-height: auto;
+    padding: 10rem 0 6rem;
+  }
+
+  .hero-fullwidth .container {
+    padding: 0 1.5rem;
+  }
+
+  .hero-fullwidth .hero-content {
+    justify-content: center;
+  }
+
   .hero-content {
     flex-direction: column;
     text-align: center;
     gap: 2rem;
   }
 
-  .hero-text {
+  .hero-text,
+  .hero-fullwidth .hero-text {
     text-align: center;
+  }
+
+  .hero-fullwidth .trust-badges {
+    justify-content: center;
   }
 
   .profile-image {
@@ -1481,8 +1540,9 @@ footer p:first-of-type {
 
 @media (max-width: 480px) {
   .hero-content h1,
-  .niche-hero-text h1 {
-    font-size: 1.9rem;
+  .niche-hero-text h1,
+  .hero-fullwidth .hero-text h1 {
+    font-size: 2.2rem;
   }
 
   .hero-subtitle,

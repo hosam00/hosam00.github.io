@@ -1,20 +1,28 @@
-// Simple JavaScript for Web Scraping Developer Website
+// JavaScript for Hossam Gamal — Web Scraping Developer Website
 
 document.addEventListener('DOMContentLoaded', function() {
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
     const hamburger = document.querySelector('.hamburger');
     const navMenu = document.querySelector('.nav-menu');
     const navbar = document.querySelector('.navbar');
 
-    // Mobile Navigation Toggle
     if (hamburger && navMenu) {
-        hamburger.addEventListener('click', () => {
+        const toggleMenu = () => {
             navMenu.classList.toggle('active');
             hamburger.classList.toggle('active');
+        };
+
+        hamburger.addEventListener('click', toggleMenu);
+        hamburger.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleMenu();
+            }
         });
 
-        // Close menu when clicking on nav links
-        const navLinks = document.querySelectorAll('.nav-link');
-        navLinks.forEach(link => {
+        document.querySelectorAll('.nav-link').forEach(link => {
             link.addEventListener('click', () => {
                 navMenu.classList.remove('active');
                 hamburger.classList.remove('active');
@@ -22,9 +30,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // Smooth scrolling for same-page anchor links only
-    const navLinks = document.querySelectorAll('a[href^="#"]');
-    navLinks.forEach(link => {
+    // Smooth scrolling for same-page anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
         link.addEventListener('click', function(e) {
             const targetId = this.getAttribute('href');
             if (targetId === '#') return;
@@ -32,7 +39,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const targetSection = document.querySelector(targetId);
             if (targetSection) {
                 e.preventDefault();
-                const navHeight = navbar?.offsetHeight || 80;
+                const navHeight = (navbar?.offsetHeight || 72) + 24;
                 const targetPosition = targetSection.offsetTop - navHeight;
 
                 window.scrollTo({
@@ -43,17 +50,17 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Navbar background on scroll
+    // Navbar elevation on scroll
     if (navbar) {
-        function handleScroll() {
-            if (window.scrollY > 50) {
+        const handleScroll = () => {
+            if (window.scrollY > 40) {
                 navbar.classList.add('scrolled');
             } else {
                 navbar.classList.remove('scrolled');
             }
-        }
-
+        };
         window.addEventListener('scroll', handleScroll);
+        handleScroll();
     }
 
     // Active navigation highlighting on scroll (same-page sections only)
@@ -61,14 +68,13 @@ document.addEventListener('DOMContentLoaded', function() {
     const pageNavLinks = document.querySelectorAll('.nav-link[href^="#"]');
 
     if (sections.length > 0 && pageNavLinks.length > 0) {
-        function updateActiveNav() {
-            const scrollPosition = window.scrollY + 100;
+        const updateActiveNav = () => {
+            const scrollPosition = window.scrollY + 140;
             let currentSection = null;
 
             sections.forEach(section => {
                 const sectionTop = section.offsetTop;
                 const sectionHeight = section.offsetHeight;
-
                 if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
                     currentSection = section.getAttribute('id');
                 }
@@ -82,7 +88,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     }
                 });
             }
-        }
+        };
 
         window.addEventListener('scroll', updateActiveNav);
     }

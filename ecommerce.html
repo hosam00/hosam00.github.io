@@ -4,13 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>E-commerce Price Intelligence - Hossam Gamal</title>
-    <meta name="description" content="E-commerce web scraping for price intelligence. Monitor competitor prices, stock levels, and product changes on Amazon, eBay, Carrefour, and more.">
-    <link rel="stylesheet" href="styles.css?v=4">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="E-commerce scraping for competitor prices, stock status and product data, delivered as CSV, JSON or API.">
+    <link rel="canonical" href="https://hosam00.github.io/ecommerce.html">
+    <link rel="icon" href="assets/profile-picture.jpg" type="image/jpeg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="E-commerce Data Extraction | Hossam Gamal">
+    <meta property="og:description" content="Track competitor prices, stock and product changes with clean CSV, JSON or API delivery. Free sample first.">
+    <meta property="og:url" content="https://hosam00.github.io/ecommerce.html">
+    <meta property="og:image" content="https://hosam00.github.io/assets/hero-bg.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="E-commerce Data Extraction | Hossam Gamal">
+    <meta name="twitter:description" content="Track competitor prices, stock and product changes with clean CSV, JSON or API delivery. Free sample first.">
+    <meta name="twitter:image" content="https://hosam00.github.io/assets/hero-bg.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Hossam Gamal - Web Scraping Developer",
+      "url": "https://hosam00.github.io/",
+      "description": "Freelance web scraping and data extraction: e-commerce, lead generation and custom data projects.",
+      "areaServed": "Worldwide",
+      "sameAs": [
+        "https://www.linkedin.com/in/hossam-gamal00",
+        "https://github.com/hosam00",
+        "https://www.fiverr.com/hussam_51",
+        "https://www.upwork.com/freelancers/~016934e829716e6d7e"
+      ]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
-    <!-- Navigation -->
+    <!-- Centered Floating Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
@@ -23,7 +52,7 @@
                 <li><a href="lead-generation.html" class="nav-link">Lead Generation</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-            <div class="hamburger">
+            <div class="hamburger" aria-label="Toggle navigation" role="button" tabindex="0">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -31,7 +60,7 @@
         </div>
     </nav>
 
-    <!-- Niche Hero -->
+    <!-- Centered Niche Hero -->
     <section class="niche-hero">
         <div class="container">
             <div class="niche-hero-content">
@@ -39,9 +68,17 @@
                     <span class="niche-label"><i class="fas fa-shopping-cart"></i> E-commerce Price Intelligence</span>
                     <h1>Know competitor prices before they know you’re watching.</h1>
                     <p>Competitors change prices, run promotions, and go out of stock while you’re still checking spreadsheets. I build scrapers that track products continuously across marketplaces — so you react to price moves in hours, not weeks.</p>
-                    <a href="#contact" class="cta-button">Get a Free Sample of Your Competitors' Pricing Data</a>
+                    <p class="proof-line">Fiverr Level 2 &middot; 4.9 from 167 reviews &middot; 265 orders on my top gig &middot; 16 of 17 rated Upwork jobs 5-star</p>
+                    <div class="cta-group">
+                        <a href="#contact" class="cta-button">Get a free sample</a>
+                        <a href="#pricing" class="cta-button-ghost">View pilot pricing</a>
+                    </div>
                 </div>
-                <div class="niche-hero-visual">
+                <div class="browser-frame">
+                    <div class="browser-bar">
+                        <div class="browser-dots"><span></span><span></span><span></span></div>
+                        <div class="browser-title">amazon-product-pricing.xlsx</div>
+                    </div>
                     <img src="assets/amazon-scraper.jpg" alt="Amazon product data exported to Excel">
                 </div>
             </div>
@@ -65,44 +102,55 @@
                 </div>
                 <div class="value-card">
                     <i class="fas fa-balance-scale"></i>
-                    <h3>MAP & positioning</h3>
+                    <h3>MAP &amp; positioning</h3>
                     <p>Track seller prices, promotions, and stock status to enforce MAP policies or optimize your own positioning.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Case Study Section -->
-    <section class="case-study-section niche-case-study">
+    <!-- Centered Case Study Section -->
+    <section class="niche-case-study">
         <div class="container">
-            <h2 class="section-title">Case Study: Amazon-Style Product & Price Monitoring</h2>
+            <h2 class="section-title">Case Study: Archived store to complete US part-number dataset</h2>
             <div class="case-study-layout">
                 <div class="case-study-image">
-                    <img src="assets/amazon-scraper.jpg" alt="Amazon product data in spreadsheet format">
+                    <div class="browser-frame">
+                        <div class="browser-bar">
+                            <div class="browser-dots"><span></span><span></span><span></span></div>
+                            <div class="browser-title">export-structure-preview.png</div>
+                        </div>
+                        <img loading="lazy" src="assets/Pull-data-from-website-to-excel.png" alt="Generic export structure preview; client dataset not shown">
+                    </div>
+                    <p class="image-caption">Export structure preview. Client dataset not shown.</p>
                 </div>
-                <div class="case-study-content">
+                <div class="case-study-grid">
                     <div class="case-study-block">
-                        <h3><i class="fas fa-exclamation-circle"></i> The Problem</h3>
-                        <p>An e-commerce startup needed to monitor tens of thousands of competing products across a dozen categories. They were losing margin because price moves were spotted too late, and their previous scrapers kept getting blocked.</p>
+                        <h3><i class="fas fa-user-tie"></i> The client</h3>
+                        <p>E-commerce client, name withheld. Upwork contract completed Mar-Apr 2026, rated 5.0.</p>
                     </div>
                     <div class="case-study-block">
-                        <h3><i class="fas fa-lightbulb"></i> The Solution</h3>
-                        <p>I built a scraper with anti-detection measures, automated price tracking, and structured data delivery. The system handled dynamic pages, collected price/stock/review data, and pushed updates on a regular schedule.</p>
+                        <h3><i class="fas fa-exclamation-circle"></i> The problem</h3>
+                        <p>The product catalogue lived on an archived storefront. The client needed every US part number in a machine-readable dataset, not screenshots or partial exports.</p>
                     </div>
                     <div class="case-study-block">
-                        <h3><i class="fas fa-trophy"></i> The Result</h3>
+                        <h3><i class="fas fa-lightbulb"></i> The solution</h3>
+                        <p>I extracted the full set of requested US part numbers from the archived site and delivered the complete JSON dataset.</p>
+                    </div>
+                    <div class="case-study-block">
+                        <h3><i class="fas fa-trophy"></i> The result</h3>
                         <ul>
-                            <li>Improved pricing decisions across the monitored catalog</li>
-                            <li>Updates running automatically every 6 hours</li>
-                            <li>Stable data flow without persistent blocking issues</li>
+                            <li>Full JSON dataset of the requested US part numbers.</li>
+                            <li>Upwork contract rated 5.0.</li>
+                            <li>Delivered as a file the client could load directly into their system.</li>
                         </ul>
                     </div>
-                    <div class="tech-stack">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Scrapy</span>
-                        <span class="tech-tag">Requests</span>
-                        <span class="tech-tag">JSON</span>
-                    </div>
+                </div>
+                <p class="supporting-proof">Also delivered: Amazon product scraping script (Dec 2024, Upwork 5.0), PrestaShop store extraction (Jan 2023, Upwork 5.0), and a public Scrapy price monitor on GitHub. At SourceMogul I worked on e-commerce extraction at millions of URLs per day; that scale came from employment, not a client project.</p>
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Scrapy</span>
+                    <span class="tech-tag">JSON</span>
                 </div>
             </div>
         </div>
@@ -121,11 +169,12 @@
                 <div class="scope-item">
                     <i class="fas fa-store"></i>
                     <h4>Source coverage</h4>
-                    <p>Amazon, eBay, Carrefour, Souq, Dubizzle, and other marketplaces or direct retailer sites.</p>
+                    <p><strong>Sources I've worked with:</strong> Amazon, eBay (portfolio), PrestaShop stores.</p>
+                    <p><strong>Also possible:</strong> Carrefour, Dubizzle and other marketplaces or direct retailer sites.</p>
                 </div>
                 <div class="scope-item">
                     <i class="fas fa-bell"></i>
-                    <h4>Alerts & cadence</h4>
+                    <h4>Alerts &amp; cadence</h4>
                     <p>Scheduled updates with price-drop, stock-out, or seller-change notifications.</p>
                 </div>
                 <div class="scope-item">
@@ -137,108 +186,29 @@
         </div>
     </section>
 
-    <!-- Pricing Section -->
-    <section id="pricing" class="pricing">
+    <!-- Pricing -->
+    <section id="pricing" class="pricing pricing-compact">
         <div class="container">
-            <h2 class="section-title">Pricing</h2>
-            <p class="section-intro">Same tiers across all services. Start with a low-risk pilot to validate the data before scaling.</p>
-
-            <div class="pricing-category">
-                <h3><i class="fas fa-bolt"></i> One-Time Scrapes</h3>
-                <p class="pricing-subtitle">Perfect for projects with defined scope</p>
-                <div class="pricing-grid">
-                    <div class="pricing-card">
-                        <div class="pricing-header">
-                            <h4>Small / Pilot</h4>
-                            <div class="pricing-price">$150</div>
-                            <div class="pricing-delivery">2-3 days delivery</div>
-                        </div>
-                        <ul class="pricing-features">
-                            <li><i class="fas fa-check"></i> Up to 2,000 records</li>
-                            <li><i class="fas fa-check"></i> 1 website</li>
-                            <li><i class="fas fa-check"></i> CSV/Excel/JSON export</li>
-                            <li><i class="fas fa-check"></i> Sample data first</li>
-                        </ul>
-                        <a href="#contact" class="cta-button">Start a Pilot</a>
+            <h2 class="section-title">Start with a pilot</h2>
+            <div class="pricing-grid pricing-grid-single">
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Low-Risk Start</div>
+                    <div class="pricing-header">
+                        <h4>Pilot</h4>
+                        <div class="pricing-price">from $75</div>
+                        <div class="pricing-delivery">2-4 days delivery</div>
                     </div>
-                    <div class="pricing-card featured">
-                        <div class="pricing-badge">Most Popular</div>
-                        <div class="pricing-header">
-                            <h4>Medium</h4>
-                            <div class="pricing-price">$400</div>
-                            <div class="pricing-delivery">5-7 days delivery</div>
-                        </div>
-                        <ul class="pricing-features">
-                            <li><i class="fas fa-check"></i> Up to 10,000 records</li>
-                            <li><i class="fas fa-check"></i> Up to 3 websites</li>
-                            <li><i class="fas fa-check"></i> Scheduled updates</li>
-                            <li><i class="fas fa-check"></i> API access</li>
-                        </ul>
-                        <a href="#contact" class="cta-button">Get Started</a>
-                    </div>
-                    <div class="pricing-card">
-                        <div class="pricing-header">
-                            <h4>Large</h4>
-                            <div class="pricing-price">$1,000+</div>
-                            <div class="pricing-delivery">10-14 days delivery</div>
-                        </div>
-                        <ul class="pricing-features">
-                            <li><i class="fas fa-check"></i> 25,000+ records</li>
-                            <li><i class="fas fa-check"></i> Multiple websites</li>
-                            <li><i class="fas fa-check"></i> Custom delivery format</li>
-                            <li><i class="fas fa-check"></i> Priority support</li>
-                        </ul>
-                        <a href="#contact" class="cta-button">Get Started</a>
-                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Up to 2,000 records</li>
+                        <li><i class="fas fa-check"></i> 1 website</li>
+                        <li><i class="fas fa-check"></i> CSV/Excel/JSON export</li>
+                        <li><i class="fas fa-check"></i> Sample approved first</li>
+                    </ul>
+                    <a href="#contact" class="cta-button">Get a free sample</a>
+                    <a href="index.html#pricing" class="secondary-link">See all pricing tiers</a>
                 </div>
             </div>
-
-            <div class="pricing-category">
-                <h3><i class="fas fa-calendar-alt"></i> Monthly Retainers</h3>
-                <p class="pricing-subtitle">For ongoing data needs</p>
-                <div class="pricing-grid">
-                    <div class="pricing-card">
-                        <div class="pricing-header">
-                            <h4>Starter</h4>
-                            <div class="pricing-price">$300<span>/mo</span></div>
-                            <div class="pricing-delivery">Weekly updates</div>
-                        </div>
-                        <ul class="pricing-features">
-                            <li><i class="fas fa-check"></i> Up to 5K records/month</li>
-                            <li><i class="fas fa-check"></i> 1 scraping task</li>
-                            <li><i class="fas fa-check"></i> Email support</li>
-                        </ul>
-                        <a href="#contact" class="cta-button">Get Started</a>
-                    </div>
-                    <div class="pricing-card featured">
-                        <div class="pricing-badge">Best Value</div>
-                        <div class="pricing-header">
-                            <h4>Growth</h4>
-                            <div class="pricing-price">$600<span>/mo</span></div>
-                            <div class="pricing-delivery">Daily updates</div>
-                        </div>
-                        <ul class="pricing-features">
-                            <li><i class="fas fa-check"></i> Up to 20K records/month</li>
-                            <li><i class="fas fa-check"></i> Multiple tasks</li>
-                            <li><i class="fas fa-check"></i> Priority support</li>
-                        </ul>
-                        <a href="#contact" class="cta-button">Get Started</a>
-                    </div>
-                    <div class="pricing-card">
-                        <div class="pricing-header">
-                            <h4>Enterprise</h4>
-                            <div class="pricing-price">Custom</div>
-                            <div class="pricing-delivery">Custom frequency</div>
-                        </div>
-                        <ul class="pricing-features">
-                            <li><i class="fas fa-check"></i> Unlimited records</li>
-                            <li><i class="fas fa-check"></i> Custom integration</li>
-                            <li><i class="fas fa-check"></i> Dedicated support</li>
-                        </ul>
-                        <a href="#contact" class="cta-button">Contact Me</a>
-                    </div>
-                </div>
-            </div>
+            <p class="pricing-note">Final price depends on how well the target site is protected, whether it needs browser rendering or proxies, how many records you need, and how often they should refresh. Heavily protected sites are quoted individually. Small one-off job? <a href="https://www.fiverr.com/hussam_51" target="_blank" rel="noopener noreferrer">See my Fiverr gig</a>.</p>
         </div>
     </section>
 
@@ -255,6 +225,24 @@
                     <summary>Can you track stock availability and seller changes?</summary>
                     <p>Yes. Beyond price, I can capture stock status, seller name, shipping info, review counts, and rating changes — whatever is visible on the page.</p>
                 </details>
+                <details class="faq-item">
+                    <summary>What if a site changes its layout?</summary>
+                    <p>Fixes for site-layout changes are covered for an agreed period after delivery; the exact window is confirmed in your order. Ongoing coverage is included on retainers.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Is web scraping legal?</summary>
+                    <p>I only collect publicly available data, and every site is different. Before I start, I review the target site, tell you what I find (its terms, login walls, rate limits, any personal data), and we decide together how to proceed. I won't collect private or password-protected data without the account owner's authorization, and I don't scrape social media platforms. For lead lists, I collect only business contact details that are publicly listed, and you're responsible for compliant outreach (GDPR, PECR, CAN-SPAM). This is general information, not legal advice.</p>
+                </details>
+            </div>
+            <div class="hard-lines-inline">
+                <h3>Hard lines</h3>
+                <ul>
+                    <li>No private or password-protected data without the account owner's authorization.</li>
+                    <li>No personal data beyond publicly listed business contact details.</li>
+                    <li>No social media platform data.</li>
+                    <li>No bypassing of security that protects private data.</li>
+                </ul>
+                <p class="privacy-note">Privacy: happy to sign an NDA and deliver files through a private link.</p>
             </div>
         </div>
     </section>
@@ -265,47 +253,94 @@
             <div class="niche-cta-box">
                 <h2>See your competitors' pricing data today</h2>
                 <p>Send me a product category or competitor URL and I'll deliver a free sample dataset so you can evaluate quality before committing.</p>
-                <a href="#contact" class="cta-button">Get a Free Sample</a>
+                <blockquote class="inline-testimonial">
+                    <p>&ldquo;Great working with Hossam. Solved all blockers from the websites to be able to scrape the data accurately. Will definitely work with him again!&rdquo;</p>
+                    <cite>&mdash; ziad1234566, Egypt <span class="testimonial-source">Verified Fiverr client</span></cite>
+                </blockquote>
+                <a href="#contact" class="cta-button">Get a free sample</a>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Centered Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
             <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-intro">Tell me about your project and I'll get back to you within 2 hours.</p>
-            <div class="contact-content">
-                <div class="contact-methods">
-                    <a href="mailto:hosamgamal33345@gmail.com" class="contact-btn">
-                        <i class="fas fa-envelope"></i> Email Me
-                    </a>
+            <p class="contact-intro">Tell me about your project and I'll typically reply within a few hours.</p>
+            <p class="site-meta">Based in Egypt (Cairo time). English and Arabic.</p>
+
+            <div class="contact-stack">
+                <div class="next-steps-banner">
+                    <h3>What happens next</h3>
+                    <ol class="next-steps-grid">
+                        <li><span>Step 01</span>You send the target site and the fields you need.</li>
+                        <li><span>Step 02</span>I review the site and reply within a few hours.</li>
+                        <li><span>Step 03</span>You get a free sample of 50–100 rows to inspect.</li>
+                        <li><span>Step 04</span>We confirm scope, then I build, test, and deliver.</li>
+                    </ol>
                 </div>
-                <p class="contact-description">Ready to automate your data collection? Connect with me directly.</p>
-                <div class="contact-icons">
-                    <a href="mailto:hosamgamal33345@gmail.com" title="Email" class="magnetic-link">
-                        <i class="fas fa-envelope"></i>
+
+                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+                    <!-- ACTION REQUIRED: replace YOUR_FORM_ID with your Formspree form ID before publishing. -->
+                    <div class="form-grid">
+                        <label>Name <input type="text" name="name" placeholder="Your name" required></label>
+                        <label>Email <input type="email" name="email" placeholder="you@company.com" required></label>
+                        <label class="form-wide">Target website(s) <input type="text" name="websites" placeholder="https://example.com" required></label>
+                        <label class="form-wide">Data fields you need <textarea name="fields" rows="3" placeholder="e.g. Product title, price, SKU, stock status, seller name" required></textarea></label>
+                        <label>Volume and frequency <input type="text" name="volume" placeholder="e.g. 2,000 rows weekly"></label>
+                        <label>Delivery format
+                            <select name="format">
+                                <option>CSV</option>
+                                <option>Excel</option>
+                                <option>JSON</option>
+                                <option>Database/API</option>
+                            </select>
+                        </label>
+                        <label>Deadline <input type="text" name="deadline" placeholder="e.g. Within 4 days"></label>
+                        <label>Budget range (optional) <input type="text" name="budget" placeholder="e.g. $75 - $400"></label>
+                    </div>
+                    <button type="submit" class="cta-button">Get a free sample</button>
+                </form>
+
+                <div class="contact-direct">
+                    <a href="mailto:hosamgamal33345@gmail.com" class="cta-button-ghost">
+                        <i class="fas fa-envelope"></i> Email me instead
                     </a>
-                    <a href="https://www.linkedin.com/in/hossam-gamal00" title="LinkedIn" target="_blank" rel="noopener noreferrer" class="magnetic-link">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/hosam00" title="GitHub" target="_blank" rel="noopener noreferrer" class="magnetic-link">
-                        <i class="fab fa-github"></i>
-                    </a>
+                    <div class="contact-icons">
+                        <a href="mailto:hosamgamal33345@gmail.com" title="Email" class="magnetic-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://www.fiverr.com/hussam_51" title="Fiverr" target="_blank" rel="noopener noreferrer" class="magnetic-link">
+                            <svg class="brand-icon" viewBox="0 0 24 24" role="img" aria-label="Fiverr"><title>Fiverr</title><path d="M23.004 15.588a.995.995 0 1 0 .002-1.99.995.995 0 0 0-.002 1.99zm-.996-3.705h-.85c-.546 0-.84.41-.84 1.092v2.466h-1.61v-3.558h-.684c-.547 0-.84.41-.84 1.092v2.466h-1.61v-4.874h1.61v.74c.264-.574.626-.74 1.163-.74h1.972v.74c.264-.574.625-.74 1.162-.74h.527v1.316zm-6.786 1.501h-3.359c.088.546.43.858 1.006.858.43 0 .732-.175.83-.487l1.425.4c-.351.848-1.22 1.364-2.255 1.364-1.748 0-2.549-1.355-2.549-2.515 0-1.14.703-2.505 2.45-2.505 1.856 0 2.471 1.384 2.471 2.408 0 .224-.01.37-.02.477zm-1.562-.945c-.04-.42-.342-.81-.889-.81-.508 0-.81.225-.908.81h1.797zM7.508 15.44h1.416l1.767-4.874h-1.62l-.86 2.837-.878-2.837H5.72l1.787 4.874zm-6.6 0H2.51v-3.558h1.524v3.558h1.591v-4.874H2.51v-.302c0-.332.235-.536.606-.536h.918V8.412H2.85c-1.162 0-1.943.712-1.943 1.755v.4H0v1.316h.908v3.558z"></path></svg>
+                        </a>
+                        <a href="https://www.upwork.com/freelancers/~016934e829716e6d7e" title="Upwork" target="_blank" rel="noopener noreferrer" class="magnetic-link">
+                            <svg class="brand-icon" viewBox="0 0 24 24" role="img" aria-label="Upwork"><title>Upwork</title><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"></path></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/hossam-gamal00" title="LinkedIn" target="_blank" rel="noopener noreferrer" class="magnetic-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/hosam00" title="GitHub" target="_blank" rel="noopener noreferrer" class="magnetic-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- Centered Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Hossam Gamal. Professional Web Scraping Services.</p>
-            <p>Email: hosamgamal33345@gmail.com</p>
+            <p>&copy; <span id="year">2026</span> Hossam Gamal. Professional Web Scraping Services.</p>
+            <p class="reviews-line">Reviews: <a href="https://www.fiverr.com/hussam_51" target="_blank" rel="noopener noreferrer">Fiverr</a> &middot; <a href="https://www.upwork.com/freelancers/~016934e829716e6d7e" target="_blank" rel="noopener noreferrer">Upwork</a> &middot; <a href="https://www.fiverr.com/hussam_51/web-scraping-data-mining-extraction-from-any-website" target="_blank" rel="noopener noreferrer">Google Maps lead-gen gig</a> &middot; <a href="https://github.com/hosam00" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+            <p>Email: <a href="mailto:hosamgamal33345@gmail.com">hosamgamal33345@gmail.com</a></p>
             <div class="footer-links">
                 <a href="https://www.linkedin.com/in/hossam-gamal00" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                 <a href="https://github.com/hosam00" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.fiverr.com/hussam_51" target="_blank" rel="noopener noreferrer">Fiverr</a>
+                <a href="https://www.upwork.com/freelancers/~016934e829716e6d7e" target="_blank" rel="noopener noreferrer">Upwork</a>
                 <a href="mailto:hosamgamal33345@gmail.com">Email</a>
+                <a href="index.html#pricing">See pricing</a>
             </div>
         </div>
     </footer>
